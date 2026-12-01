@@ -1,5 +1,6 @@
 
 import streamlit as st
+from interfaces.hormigas_ui import mostrar_hormigas
 from interfaces.epidemia_ui import mostrar_epidemia
 st.set_page_config(
     page_title="Laboratorio de Simulación",
@@ -40,6 +41,6 @@ if proyecto == "Inicio":
 elif proyecto == "Propagación de una epidemia":
     mostrar_epidemia()
 
-elif proyecto == "Civilización de hormigas":
+elif proyecto ==     mostrar_hormigas():
     st.title("🐜 Civilización de hormigas")
     st.info("Simulador en desarrollo.")
